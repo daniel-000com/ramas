@@ -1,3 +1,99 @@
-body { font-family: sans-serif; background-color: #f4f4f4; color: #333; padding: 20px; }
-.comando { background: white; padding: 15px; margin-bottom: 10px; border-left: 5px solid #2ecc71; border-radius: 4px; }
-h1 { color: #2c3e50; }
+/* ======== ESTILOS GENERALES ======== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: "Segoe UI", Arial, sans-serif;
+    background:#992305;
+    color:#f1f5f9;
+    padding:40px;
+}
+
+/* ======== HEADER ======== */
+
+header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+header h1{
+    font-size:2.8rem;
+    color:#f89838;
+    margin-bottom:10px;
+}
+
+header p{
+    color:#b89994;
+    font-size:1.1rem;
+}
+
+/* ======== CONTENEDOR ======== */
+
+#contenedor{
+    display:grid;
+
+    /* Muestra varias tarjetas por fila */
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:25px;
+}
+
+/* ======== TARJETAS ======== */
+
+.comando{
+
+    background:#b91e10;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    border-left:6px solid #e35d48;
+
+    transition:0.3s;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.35);
+}
+
+.comando:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 12px 25px rgba(0,0,0,.55);
+
+    border-left-color:#c58c22;
+}
+
+.comando h2{
+
+    color:#fec497;
+
+    margin-bottom:15px;
+
+    font-size:1.4rem;
+}
+
+.comando p{
+
+    color:#cbd5e1;
+
+    line-height:1.6;
+}
+
+/* ======== RESPONSIVE ======== */
+
+@media(max-width:700px){
+
+    body{
+        padding:20px;
+    }
+
+    header h1{
+        font-size:2rem;
+    }
+
+}
