@@ -8,7 +8,7 @@
 
 body{
     font-family: "Segoe UI", Arial, sans-serif;
-    background:#992305;
+    background:#4c063f;
     color:#f1f5f9;
     padding:40px;
 }
@@ -46,7 +46,7 @@ header p{
 
 .comando{
 
-    background:#b91e10;
+    background:#42294f;
 
     border-radius:15px;
 
@@ -56,7 +56,7 @@ header p{
 
     transition:0.3s;
 
-    box-shadow:0 8px 18px rgba(0,0,0,.35);
+    box-shadow:0 8px 18px rgba(188, 14, 14, 0.578);
 }
 
 .comando:hover{
